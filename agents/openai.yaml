@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build DB Wiki"
+  short_description: "Turn DB notes into Obsidian wiki"
+  default_prompt: "Use $build-db-wiki to convert this folder of DB text notes into a Korean Obsidian wiki."
